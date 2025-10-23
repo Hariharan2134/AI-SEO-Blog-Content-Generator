@@ -1,0 +1,5 @@
+{
+  "name": "AI SEO Blog Content Generator",
+  "description": "An application that generates SEO-optimized blog content with AI-generated images based on user prompts, tone, and keywords. The final content is formatted for easy copying and pasting into a blog.",
+  "requestFramePermissions": []
+}
